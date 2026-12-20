@@ -151,9 +151,12 @@ footer:
     - label: "Facebook"
       icon: "fab fa-fw fa-square-facebook"
       # url:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com/in/jevinson-ebert"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url: "https://github.com/JevinsonE"
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
