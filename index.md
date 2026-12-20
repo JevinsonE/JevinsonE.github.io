@@ -1,8 +1,10 @@
 ---
 layout: single
 author_profile: true
-title: Home
+title: Home Page
+toc: false
 ---
+
 ## About Me
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in elit interdum, interdum nibh in, tincidunt felis. Quisque dictum tellus massa, at tempus arcu imperdiet eget. Quisque turpis purus, luctus et mattis non, faucibus cursus sapien. Fusce et laoreet lacus. Pellentesque at purus vitae nunc dapibus vulputate eget eget nisi. In vulputate pharetra eros at faucibus. Vivamus fermentum a tellus sit amet eleifend. Morbi lacinia, ante a auctor pretium, ligula elit egestas ipsum, eu porttitor quam leo vel sem. Praesent elementum eros in neque sollicitudin elementum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Fusce lobortis tellus mollis feugiat pellentesque.
